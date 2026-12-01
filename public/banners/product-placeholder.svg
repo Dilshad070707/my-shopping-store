@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+ <rect width="600" height="600" rx="36" fill="#f7edf0"/>
+ <circle cx="300" cy="245" r="95" fill="#ead0d8"/>
+ <path d="M110 465l125-130 82 82 58-62 115 110H110z" fill="#8e1730"/>
+ <text x="300" y="535" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" fill="#54101f">MEESHO SHOPPING</text>
+</svg>
