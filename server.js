@@ -1223,12 +1223,13 @@ app.post(
   adminLoginLimiter,
   async (req, res) => {
     try {
-      const email = req.customer.email;
+      const body = req.body || {};
 
-      const password =
-        String(
-          req.body.password || ""
-        );
+   const email = String(body.email || "")
+  .trim()
+  .toLowerCase();
+
+   const password = String(body.password || "");
 
       if (
         email !==
